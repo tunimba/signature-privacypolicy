@@ -1,6 +1,6 @@
 # Privacy Policy — Signafy
 
-Last Updated: 2026/7/16
+Last Updated: 2026/7/19
 
 ## 1. Acceptance of Terms
 
@@ -20,7 +20,7 @@ When you use the AI signature *Create* feature, the text you provide (such as th
 
 **Signature images** — Used for App Functionality
 
-When you *scan* a photo of a handwritten signature, the image is processed **on your device** to remove the background. Scanned photos are not uploaded to our servers or sent to our AI provider. Signatures you save are stored **locally on your device**; we do not keep a copy.
+When you *scan* a photo of a handwritten signature, the image is first processed **on your device** to remove the background. If on-device processing can't cleanly extract your signature (for example, a dark photo or a busy background), the photo can be sent — only with your consent — to our AI provider for one-time processing. It is used solely to extract your signature, and it is not stored or retained on our servers or by the AI provider. Signatures you save are stored **locally on your device**; we do not keep a copy.
 
 ### Identifiers
 
@@ -58,12 +58,12 @@ Anonymous service data, including IP address, is collected to ensure secure and 
 
 ## 3. No Face or Biometric Data
 
-Signafy works with signatures, not faces. The app does **not** collect, store, extract, or analyze any face data, biometric identifiers, or facial geometry. Photos you scan are treated as whole images for the sole purpose of isolating your signature from its background, and this happens on your device. Signafy performs no facial recognition, biometric identification, or profiling of any kind.
+Signafy works with signatures, not faces. The app does **not** collect, store, extract, or analyze any face data, biometric identifiers, or facial geometry. Photos you scan are treated as whole images for the sole purpose of isolating your signature from its background — whether that happens on your device or, with your consent, during one-time AI processing. Signafy performs no facial recognition, biometric identification, or profiling of any kind.
 
 ## 4. How We Process Your Content
 
-- **AI generation (on our AI provider):** The text you enter for the Create feature is sent to our third-party AI provider, OpenRouter, Inc., to generate signature images. It is used only for temporary processing to produce your result and is not retained or reused.
-- **Scanning (on your device):** Photos you scan are processed locally on your device to remove the background. They are not uploaded.
+- **AI generation (on our AI provider):** The text you enter for the Create feature — and, if you consent, a scanned photo that needs extra cleanup — is sent to our third-party AI provider, OpenRouter, Inc., to generate signature images. It is used only for temporary processing to produce your result and is not retained or reused.
+- **Scanning (on your device first):** Photos you scan are processed locally on your device to remove the background. Only if local processing isn't enough — and only with your consent — is the photo sent to our AI provider for one-time cleanup.
 - **No storage of your signatures:** Signatures you save are stored only on your device. We do not store them on our servers.
 - **No human review:** All processing is handled automatically. No employee accesses or views your content unless you explicitly contact our support team for help.
 
@@ -71,7 +71,7 @@ Signafy works with signatures, not faces. The app does **not** collect, store, e
 
 We use the following third-party services:
 
-- **OpenRouter, Inc.** — AI-powered signature generation from the text you provide. Input is used only for temporary processing and is not retained or reused.
+- **OpenRouter, Inc.** — AI-powered signature generation from the text you provide and, with your consent, one-time cleanup of scanned signature photos. Input is used only for temporary processing and is not retained or reused.
 - **RevenueCat** — Subscription and purchase management. Collects device identifiers and purchase history to manage entitlements.
 - **Firebase Analytics** — Anonymous usage analytics. Collects device identifiers and product interaction data.
 - **Firebase Crashlytics** — Crash reporting and diagnostics. Collects crash data and diagnostic information.
@@ -85,6 +85,7 @@ These services process data only to the extent required for their core functions
 
 - **Signatures:** Stored only on your device. We do not retain them.
 - **Text input:** Used only for temporary AI processing and not retained by us.
+- **Scanned photos:** Processed on your device; if sent for AI cleanup with your consent, used only for temporary processing and not retained.
 - **Analytics and diagnostics:** Retained in anonymous, aggregated form by third-party providers according to their own retention policies.
 - **Purchase information:** Managed by Apple and RevenueCat under their respective privacy and retention policies.
 - **No user data is linked to personal identity.**
